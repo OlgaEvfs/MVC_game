@@ -1,0 +1,9 @@
+# Видео (запись экрана)
+*.mp4
+
+# Временные файлы и заметки
+PDO_expample.txt
+
+# Системный мусор Windows
+Thumbs.db
+desktop.ini

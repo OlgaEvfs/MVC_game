@@ -1,0 +1,191 @@
+/*homepage*/
+body {
+  max-width: 1280px;
+  background: #7739a7;
+  margin: 0 auto;
+  padding: 20px;
+  padding-bottom: 50px;
+}
+h2.homepage-title {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2.5rem;
+  color: white;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+/*footer*/
+footer {
+    text-align: center;
+    padding: 15px 0;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.9rem;
+    left: 0;
+}
+/*homepage*/
+article {
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+  font-size: 2rem;
+  color: rgb(63, 8, 103);
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  line-height: 1.5;
+  background-color: #d7d1e1;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.text-muted a {
+  text-decoration: none;
+  color: white;
+}
+.text-muted {
+  color: white;
+  font-size: 1.5rem;
+}
+/* books list, homepage*/
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-family: 'Times new roman' sans-serif;
+  color: #c894db;
+  font-size: 3rem;
+}
+
+/* Стиль для каждой карточки*/
+.articles-container {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  background: #907ff3;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: box-shadow 0.3s ease;
+}
+/*all articles*/
+article:hover {
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.15);
+}
+
+/* Изображение */
+article img {
+  max-width: 500px;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-right: 20px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Текстовый блок с информацией */
+article h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+article h3 a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.2s;
+}
+
+article h3 a:hover {
+  color: #6d0485;
+}
+
+/* Абзацы автора и цены */
+article p {
+  margin: 5px 0;
+  color: black;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* Кнопка "Содержание" */
+article p:last-child {
+  margin-top: 15px;
+}
+.blue {
+  color: #380344;
+}
+article p:last-child a[role="button"] {
+  display: inline-block;
+  background-color: #6d0485;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+article p:last-child a[role="button"]:hover {
+  background-color: #3d034a;
+}
+
+/* Адаптив для мобильных */
+@media (max-width: 600px) {
+  article {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  article img {
+    margin: 0 0 15px 0;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* error 404*/
+.error-404 {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 40px 30px;
+  text-align: center;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #444;
+}
+
+.error-404 h2 {
+  font-size: 3rem;
+  color: #e63946;
+  margin-bottom: 20px;
+}
+
+.error-404 p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.error-404 .btn-back {
+  display: inline-block;
+  background-color: #6d0485;;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.error-404 .btn-back:hover {
+  background-color: #3d034a;
+}
